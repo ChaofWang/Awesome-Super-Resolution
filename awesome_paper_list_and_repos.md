@@ -37,3 +37,4 @@
 | [video-super-resolution](https://github.com/thangvubk/video-super-resolution) |  Pytorch   |
 |[MMSR](https://github.com/open-mmlab/mmsr) | PyTorch |
 |[UpscalerJS](https://github.com/thekevinscott/upscalerjs) | Tensorflow.js |
+|[anime-sakuga-restore](https://github.com/B1lli/anime-sakuga-restore) | OpenCV / FFmpeg / Real-ESRGAN / Anime4K |
