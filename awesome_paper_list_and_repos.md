@@ -38,4 +38,4 @@
 |[MMSR](https://github.com/open-mmlab/mmsr) | PyTorch |
 |[UpscalerJS](https://github.com/thekevinscott/upscalerjs) | Tensorflow.js |
 |[UpRes](https://github.com/auroracapital/upres-cli) | Node.js / Python / Multi-Model API |
-
+|[anime-sakuga-restore](https://github.com/B1lli/anime-sakuga-restore) | OpenCV / FFmpeg / Real-ESRGAN / Anime4K |
